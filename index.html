@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mahak Singh | Data & AI Portfolio</title>
+    <meta
+      name="description"
+      content="Mahak Singh — MCA Data Science and AI, machine learning, analytics and software development portfolio."
+    />
+    <meta property="og:title" content="Mahak Singh | Data & AI Portfolio" />
+    <meta
+      property="og:description"
+      content="MCA candidate in Data Science & AI. Machine learning, Power BI analytics, RAG systems and Django applications."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='28' fill='%230b1120'/%3E%3Ctext x='50' y='66' font-size='46' font-weight='800' text-anchor='middle' fill='%236ee7d2' font-family='sans-serif'%3EMS%3C/text%3E%3C/svg%3E"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b1120;
+        --panel: #131d30;
+        --ink: #edf4ff;
+        --muted: #aab9ce;
+        --accent: #6ee7d2;
+        --line: #29374d;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.7 system-ui,
+          sans-serif;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 4px;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 3;
+        background: #0b1120f5;
+        border-bottom: 1px solid var(--line);
+      }
+      nav,
+      main,
+      footer {
+        max-width: 1120px;
+        margin: auto;
+        padding: 0 24px;
+      }
+      nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+        padding-block: 15px;
+      }
+      nav div {
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+      }
+      nav a {
+        color: var(--ink);
+        font-size: 14px;
+      }
+      .logo {
+        font-weight: 800;
+        color: var(--accent);
+        font-size: 21px;
+      }
+      section {
+        padding: 65px 0;
+        scroll-margin-top: 100px;
+        border-bottom: 1px solid var(--line);
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 1.6fr 1fr;
+        gap: 36px;
+        align-items: center;
+        min-height: 520px;
+        background: radial-gradient(
+          ellipse at 85% 45%,
+          #153b47 0,
+          transparent 55%
+        );
+      }
+      .eyebrow {
+        color: var(--accent);
+        font-size: 12px;
+        font-weight: 750;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+      h1 {
+        font-size: clamp(48px, 8vw, 86px);
+        line-height: 1.04;
+        letter-spacing: -4px;
+        margin: 15px 0;
+      }
+      h2 {
+        font-size: 34px;
+        line-height: 1.2;
+        margin: 8px 0 24px;
+      }
+      h3 {
+        line-height: 1.35;
+        margin: 8px 0;
+      }
+      p {
+        color: var(--muted);
+      }
+      .lead {
+        font-size: 20px;
+        max-width: 650px;
+      }
+      .actions,
+      .filters,
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .btn,
+      button {
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        padding: 10px 16px;
+        background: var(--panel);
+        color: var(--ink);
+        font: inherit;
+        cursor: pointer;
+      }
+      .primary,
+      button[aria-pressed="true"] {
+        background: var(--accent);
+        color: #092020;
+        border-color: var(--accent);
+        font-weight: 700;
+      }
+      .monogram {
+        width: min(100%, 280px);
+        aspect-ratio: 1;
+        margin: auto;
+        display: grid;
+        place-items: center;
+        border: 1px solid #477a83;
+        border-radius: 36%;
+        background: linear-gradient(140deg, #193a50, #102132);
+        font-size: 92px;
+        font-weight: 800;
+        color: var(--accent);
+        box-shadow: 0 0 80px #37c5b51a;
+        overflow: hidden;
+      }
+      .monogram img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 20%;
+        display: block;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+      .panel {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 23px;
+        min-width: 0;
+      }
+      .panel p {
+        font-size: 15px;
+      }
+      .cert {
+        display: flex;
+        flex-direction: column;
+      }
+      .cert .btn {
+        align-self: flex-start;
+        margin-top: auto;
+        font-size: 14px;
+        padding: 8px 14px;
+        color: var(--accent);
+      }
+      .cert .btn:hover {
+        text-decoration: none;
+        border-color: var(--accent);
+      }
+      .metric {
+        font-size: 30px;
+        font-weight: 800;
+        color: var(--accent);
+      }
+      .tags span {
+        font-size: 12px;
+        background: #203048;
+        border-radius: 6px;
+        padding: 4px 9px;
+        color: #c9daef;
+      }
+      .project {
+        display: flex;
+        flex-direction: column;
+      }
+      .project .links {
+        margin-top: auto;
+        padding-top: 16px;
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+        font-size: 15px;
+      }
+      .project .visual {
+        height: 190px;
+        position: relative;
+        border-radius: 10px;
+        background: linear-gradient(120deg, #1b3750, #183d3c);
+        display: grid;
+        place-items: center;
+        font-size: 38px;
+        color: var(--accent);
+        overflow: hidden;
+      }
+      .shot-next {
+        position: absolute;
+        right: 8px;
+        bottom: 8px;
+        padding: 3px 10px;
+        font-size: 12px;
+        border-radius: 999px;
+        background: #0b1120d9;
+        color: var(--accent);
+      }
+      .visual img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        background: #101a29;
+      }
+      .filters {
+        margin-bottom: 24px;
+      }
+      .two {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      footer {
+        padding-block: 24px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 760px) {
+        .hero,
+        .grid,
+        .two {
+          grid-template-columns: 1fr;
+        }
+        .hero {
+          min-height: 0;
+        }
+        .monogram {
+          width: 150px;
+          font-size: 55px;
+          grid-row: 1;
+        }
+        section {
+          padding: 40px 0;
+        }
+        nav div {
+          gap: 10px;
+        }
+        h1 {
+          letter-spacing: -2px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="logo" href="#home">MS.</a>
+        <div>
+          <a href="#about">About</a><a href="#projects">Projects</a
+          ><a href="#skills">Skills</a><a href="#experience">Experience</a
+          ><a href="#education">Education</a
+          ><a href="#certifications">Certifications</a
+          ><a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div>
+          <div class="eyebrow">MCA candidate · Lucknow, India</div>
+          <h1>Mahak Singh<span style="color: var(--accent)">.</span></h1>
+          <div class="lead">
+            Data Science & AI · Analytics · Software Engineering
+          </div>
+          <p>
+            I build data-driven applications, machine learning models and AI
+            systems that turn information into useful, accessible solutions.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">Explore my work</a
+            ><a class="btn" href="resume.pdf" download>Download resume</a
+            ><a class="btn" href="https://github.com/MahakSingh13">GitHub ↗</a>
+          </div>
+        </div>
+        <!-- Photo file: photo.jpg (keep it in the same folder as this file) -->
+        <div class="monogram" aria-label="Mahak Singh">
+          <img
+            src="photo.jpg"
+            alt="Photograph of Mahak Singh"
+            onerror="this.replaceWith(document.createTextNode('MS'))"
+          />
+        </div>
+      </section>
+      <section id="about">
+        <div class="eyebrow">01 / About</div>
+        <h2>Curiosity, data and practical engineering.</h2>
+        <p class="lead">
+          I am pursuing an MCA in Data Science & Artificial Intelligence at Babu
+          Banarasi Das University. My work spans business intelligence,
+          predictive modeling, retrieval-augmented generation and
+          database-backed web applications. I am exploring entry-level
+          opportunities in data analytics, data science, AI/ML and software
+          engineering.
+        </p>
+        <div class="grid">
+          <div class="panel">
+            <div class="metric">9.0</div>
+            MCA CGPA
+          </div>
+          <div class="panel">
+            <div class="metric">2027</div>
+            Expected graduation
+          </div>
+          <div class="panel">
+            <div class="metric">10</div>
+            Projects built
+          </div>
+        </div>
+      </section>
+      <section id="projects">
+        <div class="eyebrow">02 / Selected work</div>
+        <h2>Projects & research</h2>
+        <div class="filters" aria-label="Filter projects">
+          <button data-filter="All" aria-pressed="true">All</button
+          ><button data-filter="AI / ML" aria-pressed="false">AI / ML</button
+          ><button data-filter="Analytics" aria-pressed="false">
+            Analytics</button
+          ><button data-filter="Software" aria-pressed="false">Software</button>
+        </div>
+        <div id="project-grid" class="grid"></div>
+        <p>
+          <a href="https://github.com/MahakSingh13?tab=repositories"
+            >Explore all GitHub repositories ↗</a
+          >
+        </p>
+      </section>
+      <section id="skills">
+        <div class="eyebrow">03 / Toolkit</div>
+        <h2>Technical skills</h2>
+        <div class="grid" id="skill-grid"></div>
+      </section>
+      <section id="experience">
+        <div class="eyebrow">04 / Experience</div>
+        <h2>Professional experience</h2>
+        <article class="panel">
+          <div class="eyebrow">Feb 2024 – May 2024</div>
+          <h3>Full Stack Developer Intern</h3>
+          <p>Softpro India Pvt. Ltd. · Lucknow</p>
+          <p>
+            Built a Django school management system for student records,
+            attendance, academic performance and administration. Implemented
+            CRUD workflows, role-based access and responsive Bootstrap
+            interfaces connected to SQL-backed data.
+          </p>
+        </article>
+      </section>
+      <section id="education">
+        <div class="eyebrow">05 / Education</div>
+        <h2>Academic journey</h2>
+        <div class="grid two">
+          <article class="panel">
+            <div class="eyebrow">2025 – 2027 (expected)</div>
+            <h3>Master of Computer Applications</h3>
+            <p>Data Science & AI (with IBM) · Babu Banarasi Das University</p>
+            <strong>CGPA: 9.0</strong>
+          </article>
+          <article class="panel">
+            <div class="eyebrow">2022 – 2025</div>
+            <h3>Bachelor of Computer Applications</h3>
+            <p>University of Lucknow</p>
+            <strong>73.26%</strong>
+          </article>
+        </div>
+      </section>
+      <section id="certifications">
+        <div class="eyebrow">06 / Learning</div>
+        <h2>Certifications</h2>
+        <div class="grid">
+          <article class="panel cert">
+            <h3>Data Science: Ultimate Job-Ready Program</h3>
+            <p>CodeWithHarry</p>
+            <a
+              class="btn"
+              href="https://drive.google.com/file/d/1uB4LTNR3QAhQdxVH8gQHn9itNbvz_-Pm/view?usp=drive_link"
+              target="_blank"
+              rel="noopener"
+              >View certificate ↗</a
+            >
+          </article>
+          <article class="panel cert">
+            <h3>Power BI & SQL</h3>
+            <p>Simplilearn</p>
+            <!-- TODO: replace href="#certifications" with the Power BI & SQL certificate link -->
+            <a class="btn" href="#certifications" target="_blank" rel="noopener"
+              >View certificate ↗</a
+            >
+          </article>
+          <article class="panel cert">
+            <h3>Python & Django</h3>
+            <p>Training program certificate</p>
+            <a
+              class="btn"
+              href="https://drive.google.com/file/d/1hCceyimBBhR9Ioi_BBVkAAIFzrqYbNtn/view?usp=drive_link"
+              target="_blank"
+              rel="noopener"
+              >View certificate ↗</a
+            >
+          </article>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="eyebrow">07 / Contact</div>
+        <h2>Let's connect.</h2>
+        <p>
+          Open to entry-level roles, internships and opportunities to
+          collaborate on data and AI projects.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:singhmahak131@gmail.com"
+            >Email me</a
+          ><a class="btn" href="https://linkedin.com/in/mahak-singh-071262371"
+            >LinkedIn ↗</a
+          ><a class="btn" href="https://github.com/MahakSingh13">GitHub ↗</a
+          ><a class="btn" href="resume.pdf" download>Resume PDF</a>
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 Mahak Singh · Built with HTML, CSS and JavaScript</footer>
+    <script>
+      const base = "https://github.com/MahakSingh13/";
+      const projects = [
+        // [name, category, badge, description, stack, repo, liveDemoUrl, screenshots[], hasGithubDashboardPng]
+        // Each screenshot entry is a filename, or a list of alternative filenames (first one found is used).
+        // Files are looked up in the screenshots/ folder, then next to index.html. Names are case-sensitive online.
+        [
+          "Adaptive RAG Teaching Assistant",
+          "AI / ML",
+          "AI",
+          "Problem: students get the same answers regardless of their level. Solution: a local RAG assistant that retrieves from course material (FAISS + Hugging Face embeddings), answers with Llama 3.2 via Ollama, transcribes lectures with Whisper and adapts quizzes using SQLite learner profiles. Result: on a preliminary evaluation set it beat conventional RAG on answer correctness (85.5% vs 78.5%) and semantic correctness (85.0% vs 67.5%).",
+          "Python|LangChain|FAISS|Ollama|Whisper|Streamlit",
+          "",
+          "",
+          [["Adaptive_rag_b3f586.png", "Adaptive_rag.png", "Adaptive_rag_1.png", "adaptive_rag.png", "adaptive_rag_1.png"]],
+        ],
+        [
+          "E-Commerce Analytics Dashboard",
+          "Analytics",
+          "BI",
+          "Problem: scattered sales data with no single view of performance. Solution: an interactive Power BI dashboard tracking 8.91M revenue across 19K orders and 4,338 customers, with monthly trends, product performance and country filters.",
+          "Power BI|KPI analysis",
+          "E-Commerce-Analytics-PowerBI",
+          "",
+          [["ecommerce_1.png", "ecommerce.png"]],
+          true,
+        ],
+        [
+          "Road Accident Analysis Dashboard",
+          "Analytics",
+          "BI",
+          "Problem: understanding where and how UK road casualties change. Solution: a Power BI dashboard comparing 2021 and 2022 (195.7K casualties, down 12%) by vehicle type, road type, light conditions and location.",
+          "Power BI|YoY analysis",
+          "Road-Accident-Analysis-PowerBI",
+          "",
+          [["Road_accident_1.png", "Road_accident.png", "road_accident.png", "Screenshot_2026-12-13_220515.png"]],
+          true,
+        ],
+        [
+          "ReelCraft AI",
+          "Software",
+          "AI",
+          "Problem: making short videos is slow. Solution: a Flask app that turns uploaded images and an ElevenLabs AI voiceover into a finished short video using FFmpeg.",
+          "Python|Flask|ElevenLabs|FFmpeg",
+          "ReelCraft-AI",
+          "",
+          [["ReelCraft.png", "reelcraft.png", "Screenshot_2026-12-14_121105.png"]],
+        ],
+        [
+          "Heart Stroke Prediction",
+          "AI / ML",
+          "ML",
+          "Problem: stroke data is heavily imbalanced, which hides the cases that matter. Solution: a classification pipeline with imbalance handling, feature engineering and model comparison on accuracy, precision, recall and F1 (prioritizing recall), deployed as a live Streamlit app.",
+          "Python|scikit-learn|Streamlit",
+          "Heart-Stoke-Prediction",
+          "https://heart-stoke-prediction-hrc5g3gww3pnojjt7rrxry.streamlit.app/",
+          [["Heart_stoke.png", "Heart_stroke.png", "heart_stroke.png", "Screenshot_2026-12-14_120920.png"]],
+        ],
+        [
+          "Gurugram House Price Prediction",
+          "AI / ML",
+          "ML",
+          "Problem: estimating property prices from messy listing data. Solution: a regression pipeline with missing-value and outlier handling, feature engineering, and model comparison using R², MAE and RMSE.",
+          "Python|Pandas|scikit-learn",
+          "",
+          "",
+          [],
+        ],
+        [
+          "Blinkit Data Analysis",
+          "Analytics",
+          "EDA",
+          "Exploratory analysis of quick-commerce data covering sales, delivery times, product categories and customer satisfaction, with Seaborn visualizations.",
+          "Python|Pandas|Seaborn",
+          "Blinkit_Analysis",
+          "",
+          [],
+        ],
+        [
+          "AI Jobs Impact Analysis",
+          "Analytics",
+          "EDA",
+          "Exploratory analysis of AI and employment data to see which roles and industries are most affected.",
+          "Python|Pandas|EDA",
+          "AI_Jobs_Impact_Analysis",
+          "",
+          [],
+        ],
+        [
+          "School Management System",
+          "Software",
+          "WEB",
+          "Built during my internship: a Django application for student records, attendance and academic performance, with role-based login (admin, teacher, student), CRUD workflows and a responsive Bootstrap interface on a SQL database. Click the preview to browse screenshots.",
+          "Django|SQL|Bootstrap",
+          "Jaipuriya-School-Management-System",
+          "",
+          [
+            ["django_website_1.png", "django_website.png"],
+            ["django_login_pg_1.png", "django_login_pg.png"],
+            ["django_student_dashboard_1.png", "django_student_dashboard.png"],
+            ["Screenshot_2026-12-14_115059_1.png", "Screenshot_2026-12-14_115059.png"],
+          ],
+        ],
+        [
+          "MongoDB Project",
+          "Software",
+          "DB",
+          "A document-oriented database project covering collections, CRUD operations and querying in MongoDB.",
+          "MongoDB",
+          "MongoDB_Project",
+          "",
+          [],
+        ],
+      ];
+      const grid = document.querySelector("#project-grid");
+      const loadImg = (name, files) =>
+        new Promise((resolve) => {
+          const go = (i) => {
+            if (i >= files.length) return resolve(null);
+            const im = new Image();
+            im.alt = name + " screenshot";
+            im.onload = () => resolve(im);
+            im.onerror = () => go(i + 1);
+            im.src = files[i];
+          };
+          go(0);
+        });
+      for (const [name, cat, mark, desc, stack, repo, demo, shots = [], dash] of projects) {
+        const el = document.createElement("article");
+        el.className = "panel project";
+        el.dataset.category = cat;
+        const repoLink = repo
+          ? `<a href="${base + repo}">View repository ↗</a>`
+          : `<a href="${base}?tab=repositories">Browse GitHub profile ↗</a>`;
+        const demoLink = demo
+          ? `<a href="${demo}" target="_blank" rel="noopener">Live demo ↗</a>`
+          : "";
+        el.innerHTML = `<div class="visual">${mark}</div><div class="eyebrow" style="margin-top:15px">${cat}</div><h3>${name}</h3><p>${desc}</p><div class="tags">${stack
+          .split("|")
+          .map((s) => `<span>${s}</span>`)
+          .join("")}</div><div class="links">${demoLink}${repoLink}</div>`;
+        const visual = el.querySelector(".visual");
+        Promise.all(
+          shots.map((f) =>
+            loadImg(
+              name,
+              [].concat(f).flatMap((n) => [`screenshots/${n}`, n]),
+            ),
+          ),
+        ).then(async (found) => {
+          let imgs = found.filter(Boolean);
+          if (!imgs.length && dash) {
+            const remote = await loadImg(name, [
+              `https://raw.githubusercontent.com/MahakSingh13/${repo}/main/dashboard.png`,
+            ]);
+            if (remote) imgs = [remote];
+          }
+          if (!imgs.length) return;
+          visual.replaceChildren(imgs[0]);
+          if (imgs.length > 1) {
+            let i = 0;
+            const btn = document.createElement("button");
+            btn.className = "shot-next";
+            btn.type = "button";
+            btn.setAttribute("aria-label", "Show next screenshot");
+            const show = () => {
+              visual.replaceChildren(imgs[i], btn);
+              btn.textContent = `${i + 1}/${imgs.length} ›`;
+            };
+            btn.onclick = () => {
+              i = (i + 1) % imgs.length;
+              show();
+            };
+            show();
+          }
+        });
+        grid.append(el);
+      }
+      document.querySelectorAll("[data-filter]").forEach((b) =>
+        b.addEventListener("click", () => {
+          document
+            .querySelectorAll("[data-filter]")
+            .forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+          document
+            .querySelectorAll(".project")
+            .forEach(
+              (p) =>
+                (p.hidden =
+                  b.dataset.filter !== "All" &&
+                  p.dataset.category !== b.dataset.filter),
+            );
+        }),
+      );
+      const skills = {
+        Programming: "Python|SQL|R|JavaScript|HTML|CSS",
+        "Data analytics":
+          "Power BI|MS Excel|Pandas|NumPy|Matplotlib|Seaborn|EDA",
+        "Machine learning":
+          "scikit-learn|Regression|Classification|Feature engineering|Model evaluation",
+        "Generative AI":
+          "RAG|LangChain|FAISS|Ollama|Llama 3.2|Hugging Face|Whisper",
+        "Web & databases":
+          "Flask|Django|Streamlit|REST APIs|SQLite|MySQL|MongoDB",
+        "Tools & learning":
+          "Git|GitHub|Jupyter|DSA|Learning PyTorch, Docker and FastAPI",
+      };
+      for (const [name, values] of Object.entries(skills)) {
+        const el = document.createElement("article");
+        el.className = "panel";
+        el.innerHTML = `<h3>${name}</h3><div class="tags">${values
+          .split("|")
+          .map((s) => `<span>${s}</span>`)
+          .join("")}</div>`;
+        document.querySelector("#skill-grid").append(el);
+      }
+    </script>
+  </body>
+</html>
